@@ -36,7 +36,7 @@ author:
   impactstory      : # URL
   orcid            : "http://orcid.org/0000-0001-6129-2703"
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  researchgate     : "https://www.researchgate.net/profile/Hilbert-Lam"
+  researchgate     : # URL
 
   # Repositories and software development
   bitbucket        : # Username - Update with your username on the site
@@ -56,7 +56,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : "hilbert-lam-56b4a01ab"
+  linkedin         : # Username
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -134,8 +134,6 @@ social:
     - "https://scholar.google.com/citations?user=lV1N_sQAAAAJ&hl=en"
     - "https://orcid.org/0000-0001-6129-2703"
     - "https://github.com/chokyotager"
-    - "https://www.researchgate.net/profile/Hilbert-Lam"
-    - "https://www.linkedin.com/in/hilbert-lam-56b4a01ab"
 
 
 # Analytics

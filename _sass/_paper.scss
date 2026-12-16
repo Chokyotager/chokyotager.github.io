@@ -41,7 +41,7 @@ $paper-border: #dbe3ec;
   margin: 0 0 0.25em;
   font-size: 2.1em;
   line-height: 1.18;
-  color: $darker-gray;
+  color: #000;
   letter-spacing: -0.015em;
 }
 
@@ -117,7 +117,7 @@ $paper-border: #dbe3ec;
     margin-bottom: 0.7em;
     padding-bottom: 0.35em;
     font-size: 1.35em;
-    color: $darker-gray;
+    color: #000;
     border-bottom: 1px solid $paper-border;
   }
 
@@ -316,7 +316,7 @@ $paper-border: #dbe3ec;
   line-height: 1.35;
 
   a {
-    color: $darker-gray;
+    color: #000;
     text-decoration: none;
 
     &:hover {
