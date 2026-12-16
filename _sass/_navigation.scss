@@ -199,6 +199,13 @@
     background-color: $primary-color;
     color: #fff;
     cursor: pointer;
+
+    &.hidden,
+    &[count="0"],
+    &:not([count]) {
+      display: none !important;
+      visibility: hidden !important;
+    }
   }
 
   .visible-links {
@@ -258,6 +265,10 @@
     border: 1px solid $border-color;
     border-radius: $border-radius;
     background: #fff;
+
+    &:empty {
+      display: none !important;
+    }
     box-shadow: 0 0 10px rgba(#000, 0.25);
 
     a {
