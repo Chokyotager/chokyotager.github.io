@@ -1,6 +1,9 @@
 ---
 permalink: /
 title: "About me"
+seo_title: "Hilbert Lam | University of Cambridge"
+description: "Hilbert Lam is a PhD student at the University of Cambridge working on computational biology, computer-aided drug design and machine learning."
+excerpt: "Hilbert Lam is a PhD student at the University of Cambridge working on computational biology, computer-aided drug design and machine learning."
 author_profile: true
 redirect_from: 
   - /about/

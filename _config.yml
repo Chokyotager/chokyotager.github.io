@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Hilbert Lam"
 title_separator          : "-"
 name                     : &name "Hilbert Lam"
-description              : &description "Biology student"
+description              : &description "Hilbert Lam is a PhD student at the University of Cambridge working on computational biology, computer-aided drug design and machine learning."
 url                      : https://hilbertlam.com # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "chokyotager/chokyotager.github.io"
@@ -147,7 +147,6 @@ analytics:
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
@@ -156,11 +155,13 @@ exclude:
   - .jekyll-assets-cache
   - .sass-cache
   - CHANGELOG
+  - CONTRIBUTING.md
   - Capfile
   - Gemfile
   - Gruntfile.js
   - LICENSE
   - README
+  - README.md
   - Rakefile
   - assets/js/_main.js
   - assets/js/plugins
@@ -168,6 +169,7 @@ exclude:
   - config
   - gulpfile.js
   - log
+  - markdown_generator
   - node_modules
   - package.json
   - tmp
@@ -218,6 +220,11 @@ collections:
 
 # Defaults
 defaults:
+  # Google Search Console verification file (keep out of sitemap)
+  - scope:
+      path: "google8c8c6b442723dd8a.html"
+    values:
+      sitemap: false
   # _posts
   - scope:
       path: ""

@@ -97,41 +97,62 @@
 <meta name="DC.type" content="Text">
 
 <!-- ScholarlyArticle JSON-LD -->
+{% assign paper_canonical = page.citation_abstract_html_url | default: canonical_url %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ScholarlyArticle",
-  "headline": {{ page.citation_title | jsonify }},
-  "name": {{ page.citation_title | jsonify }},
-  "description": {{ page.description | default: page.excerpt | jsonify }},
-  {% if page.abstract_text %}"abstract": {{ page.abstract_text | jsonify }},{% endif %}
-  "url": {{ page.citation_abstract_html_url | default: canonical_url | jsonify }},
-  "mainEntityOfPage": {{ page.citation_abstract_html_url | default: canonical_url | jsonify }},
-  "datePublished": {{ page.date | date: "%Y-%m-%d" | default: page.citation_publication_date | jsonify }},
-  "inLanguage": {{ page.citation_language | default: "en" | jsonify }},
-  "author": {
-    "@type": "Person",
-    "name": {{ page.authors_display | default: site.name | jsonify }},
-    "url": {{ site.url | jsonify }}{% if page.citation_author_orcid %},
-    "sameAs": [{{ page.citation_author_orcid | prepend: "https://orcid.org/" | jsonify }}]{% endif %}
-  }{% if page.citation_doi %},
-  "identifier": {
-    "@type": "PropertyValue",
-    "propertyID": "DOI",
-    "value": {{ page.citation_doi | jsonify }}
-  },
-  "sameAs": [
-    {{ page.citation_doi | prepend: "https://doi.org/" | jsonify }}{% if page.code_url %},
-    {{ page.code_url | jsonify }}{% endif %}
-  ]{% endif %}{% if page.citation_keywords %},
-  "keywords": {{ page.citation_keywords | jsonify }}{% endif %}{% if resolved_og_image %},
-  "image": {{ resolved_og_image | jsonify }}{% endif %}{% if page.citation_pdf_url %},
-  "encoding": {
-    "@type": "MediaObject",
-    "contentUrl": {{ page.citation_pdf_url | jsonify }},
-    "encodingFormat": "application/pdf"
-  }{% endif %}{% if page.code_url %},
-  "codeRepository": {{ page.code_url | jsonify }}{% endif %}
+  "@graph": [
+    {
+      "@type": "ScholarlyArticle",
+      "@id": {{ paper_canonical | append: "#article" | jsonify }},
+      "headline": {{ page.citation_title | jsonify }},
+      "name": {{ page.citation_title | jsonify }},
+      "description": {{ page.description | default: page.excerpt | jsonify }},
+      {% if page.abstract_text %}"abstract": {{ page.abstract_text | jsonify }},{% endif %}
+      "url": {{ paper_canonical | jsonify }},
+      "mainEntityOfPage": {{ paper_canonical | jsonify }},
+      "datePublished": {{ page.date | date: "%Y-%m-%d" | default: page.citation_publication_date | jsonify }},
+      "inLanguage": {{ page.citation_language | default: "en" | jsonify }},
+      "author": {
+        "@type": "Person",
+        "name": {{ page.authors_display | default: site.name | jsonify }},
+        "url": {{ site.url | jsonify }}{% if page.citation_author_orcid %},
+        "sameAs": [{{ page.citation_author_orcid | prepend: "https://orcid.org/" | jsonify }}]{% endif %}
+      }{% if page.citation_doi %},
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": {{ page.citation_doi | jsonify }}
+      },
+      "sameAs": [{{ page.citation_doi | prepend: "https://doi.org/" | jsonify }}]{% endif %}{% if page.citation_keywords %},
+      "keywords": {{ page.citation_keywords | jsonify }}{% endif %}{% if resolved_og_image %},
+      "image": {{ resolved_og_image | jsonify }}{% endif %}{% if page.citation_pdf_url %},
+      "encoding": {
+        "@type": "MediaObject",
+        "contentUrl": {{ page.citation_pdf_url | jsonify }},
+        "encodingFormat": "application/pdf"
+      }{% endif %}{% if page.code_url %},
+      "subjectOf": {
+        "@id": {{ paper_canonical | append: "#code" | jsonify }}
+      }{% endif %}
+    }{% if page.code_url %},
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": {{ paper_canonical | append: "#code" | jsonify }},
+      "name": {{ page.title | append: " — Official Implementation" | jsonify }},
+      "codeRepository": {{ page.code_url | jsonify }},
+      "url": {{ page.code_url | jsonify }},
+      "programmingLanguage": "Python",
+      "author": {
+        "@type": "Person",
+        "name": {{ page.authors_display | default: site.name | jsonify }},
+        "url": {{ site.url | jsonify }}
+      },
+      "about": {
+        "@id": {{ paper_canonical | append: "#article" | jsonify }}
+      }
+    }{% endif %}
+  ]
 }
 </script>
 {% endif %}
