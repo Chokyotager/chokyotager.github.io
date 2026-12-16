@@ -402,6 +402,26 @@ html[data-theme="dark"] {
     color: $dm-text;
   }
 
+  .pub-list__item {
+    border-bottom-color: $dm-border;
+  }
+
+  .pub-list__title a {
+    color: $dm-heading;
+
+    &:hover {
+      color: $dm-link;
+    }
+  }
+
+  .pub-list__venue {
+    color: $dm-muted;
+
+    a {
+      color: $dm-link;
+    }
+  }
+
   /* Footer */
   .page__footer {
     background-color: $dm-surface;
