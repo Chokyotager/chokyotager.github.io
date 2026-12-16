@@ -23,29 +23,54 @@ description: "Featured research and selected first-author publications by Hilber
 
 ## Selected Publications
 
-<ul class="pub-list">
-  <li class="pub-list__item">
-    <div class="pub-list__title"><a href="https://doi.org/10.64898/2026.02.10.704873" target="_blank" rel="noopener">Metadiffusion: inference-time meta-energy biasing of biomolecular diffusion models</a></div>
-    <div class="pub-list__venue"><em>bioRxiv</em> (2026) &middot; <a href="https://doi.org/10.64898/2026.02.10.704873" target="_blank" rel="noopener">doi:10.64898/2026.02.10.704873</a></div>
-  </li>
-  <li class="pub-list__item">
-    <div class="pub-list__title"><a href="https://doi.org/10.1093/bib/bbae480" target="_blank" rel="noopener">Protein language models are performant in structure-free virtual screening</a></div>
-    <div class="pub-list__venue"><em>Briefings in Bioinformatics</em> 25(6), bbae480 (2024) &middot; <a href="https://doi.org/10.1093/bib/bbae480" target="_blank" rel="noopener">doi:10.1093/bib/bbae480</a></div>
-  </li>
-  <li class="pub-list__item">
-    <div class="pub-list__title"><a href="https://doi.org/10.1016/j.tplants.2024.04.013" target="_blank" rel="noopener">Large language models in plant biology</a></div>
-    <div class="pub-list__venue"><em>Trends in Plant Science</em> 29(10), 1145&ndash;1155 (2024) &middot; <a href="https://doi.org/10.1016/j.tplants.2024.04.013" target="_blank" rel="noopener">doi:10.1016/j.tplants.2024.04.013</a></div>
-  </li>
-  <li class="pub-list__item">
-    <div class="pub-list__title"><a href="https://doi.org/10.1038/s42256-023-00683-9" target="_blank" rel="noopener">Application of variational graph encoders as an effective generalist algorithm in computer-aided drug design</a></div>
-    <div class="pub-list__venue"><em>Nature Machine Intelligence</em> 5(7), 754&ndash;764 (2023) &middot; <a href="https://doi.org/10.1038/s42256-023-00683-9" target="_blank" rel="noopener">doi:10.1038/s42256-023-00683-9</a></div>
-  </li>
-  <li class="pub-list__item">
-    <div class="pub-list__title"><a href="https://doi.org/10.3390/molecules27165277" target="_blank" rel="noopener">In silico repurposed drugs against monkeypox virus</a></div>
-    <div class="pub-list__venue"><em>Molecules</em> 27(16), 5277 (2022) &middot; <a href="https://doi.org/10.3390/molecules27165277" target="_blank" rel="noopener">doi:10.3390/molecules27165277</a></div>
-  </li>
-  <li class="pub-list__item">
-    <div class="pub-list__title"><a href="https://doi.org/10.48550/arXiv.2205.02844" target="_blank" rel="noopener">Transcripts per million ratio: applying distribution-aware normalisation over the popular TPM method</a></div>
-    <div class="pub-list__venue"><em>arXiv:2205.02844</em> (2022) &middot; <a href="https://doi.org/10.48550/arXiv.2205.02844" target="_blank" rel="noopener">doi:10.48550/arXiv.2205.02844</a></div>
-  </li>
-</ul>
+<div class="research-card">
+  <h3 class="research-card__title"><a href="https://doi.org/10.64898/2026.02.10.704873" target="_blank" rel="noopener">Metadiffusion: inference-time meta-energy biasing of biomolecular diffusion models</a></h3>
+  <p class="research-card__meta"><em>bioRxiv</em> &middot; 2026</p>
+  <div class="research-card__links">
+    <a class="paper-btn" href="https://doi.org/10.64898/2026.02.10.704873" target="_blank" rel="noopener"><i class="ai ai-doi" aria-hidden="true"></i> 10.64898/2026.02.10.704873</a>
+  </div>
+</div>
+
+<div class="research-card">
+  <h3 class="research-card__title"><a href="https://doi.org/10.1093/bib/bbae480" target="_blank" rel="noopener">Protein language models are performant in structure-free virtual screening</a></h3>
+  <p class="research-card__meta"><em>Briefings in Bioinformatics</em> 25(6), bbae480 &middot; 2024</p>
+  <div class="research-card__links">
+    <a class="paper-btn" href="https://doi.org/10.1093/bib/bbae480" target="_blank" rel="noopener"><i class="ai ai-doi" aria-hidden="true"></i> 10.1093/bib/bbae480</a>
+  </div>
+</div>
+
+<div class="research-card">
+  <h3 class="research-card__title"><a href="https://doi.org/10.1016/j.tplants.2024.04.013" target="_blank" rel="noopener">Large language models in plant biology</a></h3>
+  <p class="research-card__meta"><em>Trends in Plant Science</em> 29(10), 1145&ndash;1155 &middot; 2024</p>
+  <div class="research-card__links">
+    <a class="paper-btn" href="https://doi.org/10.1016/j.tplants.2024.04.013" target="_blank" rel="noopener"><i class="ai ai-doi" aria-hidden="true"></i> 10.1016/j.tplants.2024.04.013</a>
+  </div>
+</div>
+
+<div class="research-card">
+  <h3 class="research-card__title"><a href="https://doi.org/10.1038/s42256-023-00683-9" target="_blank" rel="noopener">Application of variational graph encoders as an effective generalist algorithm in computer-aided drug design</a></h3>
+  <p class="research-card__meta"><em>Nature Machine Intelligence</em> 5(7), 754&ndash;764 &middot; 2023</p>
+  <div class="research-card__links">
+    <a class="paper-btn" href="https://doi.org/10.1038/s42256-023-00683-9" target="_blank" rel="noopener"><i class="ai ai-doi" aria-hidden="true"></i> 10.1038/s42256-023-00683-9</a>
+  </div>
+</div>
+
+<div class="research-card">
+  <h3 class="research-card__title"><a href="https://doi.org/10.3390/molecules27165277" target="_blank" rel="noopener">In silico repurposed drugs against monkeypox virus</a></h3>
+  <p class="research-card__meta"><em>Molecules</em> 27(16), 5277 &middot; 2022</p>
+  <div class="research-card__links">
+    <a class="paper-btn" href="https://doi.org/10.3390/molecules27165277" target="_blank" rel="noopener"><i class="ai ai-doi" aria-hidden="true"></i> 10.3390/molecules27165277</a>
+  </div>
+</div>
+
+<div class="research-card">
+  <h3 class="research-card__title"><a href="https://doi.org/10.48550/arXiv.2205.02844" target="_blank" rel="noopener">Transcripts per million ratio: applying distribution-aware normalisation over the popular TPM method</a></h3>
+  <p class="research-card__meta"><em>arXiv:2205.02844</em> &middot; 2022</p>
+  <div class="research-card__links">
+    <a class="paper-btn" href="https://doi.org/10.48550/arXiv.2205.02844" target="_blank" rel="noopener"><i class="ai ai-doi" aria-hidden="true"></i> 10.48550/arXiv.2205.02844</a>
+  </div>
+</div>
+
+## Full Publication List
+
+For a complete list of publications and citations, see my <a href="https://scholar.google.com/citations?user=lV1N_sQAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar profile</a>.
