@@ -5,7 +5,7 @@ title: "Gated Relay Networks"
 seo_title: "Gated Relay Networks: Dual-Lag Delta Rules for Linear-Time Sequence Modelling — Hilbert Lam"
 subtitle: "Dual-lag delta rules for linear-time sequence modelling"
 authors_display: "Hilbert Yuen In Lam"
-venue_display: "Independent Researcher · December 2026"
+venue_display: "December 2026"
 date: 2026-12-16
 author_profile: false
 description: "Gated Relay Networks (GRN) combine Lag-1 Relay and Lag-0 Semantic head banks inside a shared linear-time delta recurrence, achieving 25.66 validation PPL at 1B tokens, stable 32× extrapolation to 32K, and 3.05× Transformer training throughput at 65K."
