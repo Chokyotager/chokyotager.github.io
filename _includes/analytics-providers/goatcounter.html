@@ -1,0 +1,33 @@
+{% if site.analytics.goatcounter.code %}
+<script data-goatcounter="https://{{ site.analytics.goatcounter.code }}.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    if (!window.goatcounter || typeof window.goatcounter.count !== 'function') return;
+    var link = e.target.closest('a[href]');
+    if (link) {
+      var href = link.getAttribute('href') || '';
+      if (/\.pdf($|[?#])/i.test(href) || /\.bib($|[?#])/i.test(href)) {
+        var url;
+        try { url = new URL(href, window.location.origin); } catch (err) { return; }
+        window.goatcounter.count({
+          path: 'download:' + url.pathname,
+          title: 'Download ' + url.pathname,
+          event: true
+        });
+        return;
+      }
+    }
+    var copyBtn = e.target.closest('#copy-bibtex-btn');
+    if (copyBtn) {
+      window.goatcounter.count({
+        path: 'copy-bibtex:' + window.location.pathname,
+        title: 'Copy BibTeX ' + window.location.pathname,
+        event: true
+      });
+    }
+  });
+})();
+</script>
+{% endif %}
