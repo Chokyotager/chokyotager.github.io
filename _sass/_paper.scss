@@ -1,0 +1,346 @@
+/* ==========================================================================
+   RESEARCH PORTFOLIO & PAPER PROJECT PAGES
+   ========================================================================== */
+
+$paper-accent: #133a63;
+$paper-accent-hover: #0d2b4a;
+$paper-surface: #f7f9fc;
+$paper-border: #dbe3ec;
+
+.paper-wrapper {
+  max-width: 880px;
+  margin: 1.75em auto 3.5em;
+  padding: 0 1.25em;
+  animation: intro 0.3s both;
+  animation-delay: 0.15s;
+}
+
+.paper-back {
+  margin-bottom: 1.5em;
+  font-size: 0.9em;
+
+  a {
+    color: $gray;
+    text-decoration: none;
+
+    &:hover {
+      color: $paper-accent;
+      text-decoration: underline;
+    }
+  }
+}
+
+.paper-header {
+  text-align: center;
+  padding-bottom: 1.75em;
+  margin-bottom: 2em;
+  border-bottom: 1px solid $paper-border;
+}
+
+.paper-header__title {
+  margin: 0 0 0.25em;
+  font-size: 2.1em;
+  line-height: 1.18;
+  color: $darker-gray;
+  letter-spacing: -0.015em;
+}
+
+.paper-header__subtitle {
+  margin: 0 0 1em;
+  font-size: 1.2em;
+  font-weight: 400;
+  line-height: 1.4;
+  color: $gray;
+}
+
+.paper-header__authors {
+  margin: 0 0 0.25em;
+  font-size: 1.05em;
+  font-weight: 600;
+  color: $dark-gray;
+}
+
+.paper-header__meta {
+  margin: 0 0 1.35em;
+  font-size: 0.92em;
+  color: $gray;
+}
+
+.paper-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65em;
+}
+
+.paper-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  padding: 0.48em 1.05em;
+  font-size: 0.9em;
+  font-weight: 600;
+  line-height: 1.2;
+  border-radius: 6px;
+  border: 1px solid $paper-border;
+  background-color: #fff;
+  color: $paper-accent !important;
+  text-decoration: none !important;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+
+  &:hover {
+    background-color: $paper-surface;
+    border-color: $paper-accent;
+    color: $paper-accent-hover !important;
+  }
+
+  &--primary {
+    background-color: $paper-accent;
+    border-color: $paper-accent;
+    color: #fff !important;
+
+    &:hover {
+      background-color: $paper-accent-hover;
+      border-color: $paper-accent-hover;
+      color: #fff !important;
+    }
+  }
+}
+
+.paper-content {
+  font-size: 1em;
+  line-height: 1.68;
+  color: $text-color;
+
+  h2 {
+    margin-top: 2.1em;
+    margin-bottom: 0.7em;
+    padding-bottom: 0.35em;
+    font-size: 1.35em;
+    color: $darker-gray;
+    border-bottom: 1px solid $paper-border;
+  }
+
+  p {
+    margin: 0 0 1.1em;
+  }
+
+  ul {
+    margin: 0 0 1.15em;
+    padding-left: 1.35em;
+  }
+
+  li {
+    margin-bottom: 0.45em;
+  }
+
+  a {
+    color: $paper-accent;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+
+    &:hover {
+      color: $paper-accent-hover;
+    }
+  }
+}
+
+.paper-figure {
+  margin: 1.4em 0 1.7em;
+  padding: 0.9em;
+  background: #fff;
+  border: 1px solid $paper-border;
+  border-radius: 8px;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 4px;
+  }
+
+  figcaption {
+    margin-top: 0.85em;
+    font-family: $global-font-family;
+    font-size: 0.86em;
+    line-height: 1.55;
+    color: $gray;
+  }
+}
+
+.paper-table-wrap {
+  overflow-x: auto;
+  margin: 1.1em 0 0.75em;
+}
+
+.paper-table {
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  border: none;
+  border-top: 2px solid $paper-accent;
+  border-bottom: 2px solid $paper-accent;
+  font-size: 0.94em;
+
+  thead {
+    background-color: $paper-surface;
+    border-bottom: 1px solid $paper-border;
+  }
+
+  th,
+  td {
+    padding: 0.65em 0.9em;
+    border: none;
+    border-bottom: 1px solid $lighter-gray;
+  }
+
+  tbody tr:last-child td {
+    border-bottom: none;
+  }
+
+  th:not(:first-child),
+  td:not(:first-child) {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+
+  th:first-child,
+  td:first-child {
+    text-align: left;
+  }
+}
+
+.paper-table-note {
+  margin-top: 0.55em !important;
+  font-size: 0.85em;
+  color: $gray;
+}
+
+.paper-callout {
+  margin: 1.25em 0 1.5em;
+  padding: 0.95em 1.15em;
+  background-color: $paper-surface;
+  border-left: 3px solid $paper-accent;
+  border-radius: 0 6px 6px 0;
+  font-size: 0.93em;
+  line-height: 1.6;
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.bibtex-box {
+  margin: 1em 0 1.5em;
+  border: 1px solid $paper-border;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: $paper-surface;
+}
+
+.bibtex-box__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5em 0.9em;
+  background-color: #eef3f8;
+  border-bottom: 1px solid $paper-border;
+  font-size: 0.82em;
+  color: $dark-gray;
+}
+
+.bibtex-box__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75em;
+}
+
+.bibtex-box__download {
+  font-size: 0.95em;
+  text-decoration: none !important;
+
+  &:hover {
+    text-decoration: underline !important;
+  }
+}
+
+.bibtex-copy-btn {
+  padding: 0.25em 0.7em;
+  font-size: 0.95em;
+  font-weight: 600;
+  color: $paper-accent;
+  background-color: #fff;
+  border: 1px solid $paper-border;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+
+  &:hover {
+    background-color: $paper-surface;
+    border-color: $paper-accent;
+  }
+}
+
+.bibtex-box pre {
+  margin: 0;
+  padding: 1em 1.1em;
+  overflow-x: auto;
+  background: transparent;
+  border: none;
+  font-family: $monospace;
+  font-size: 0.84em;
+  line-height: 1.55;
+  color: $darker-gray;
+}
+
+/* Research portfolio cards */
+.research-card {
+  margin: 1.25em 0 1.5em;
+  padding: 1.2em 1.3em;
+  border: 1px solid $paper-border;
+  border-radius: 8px;
+  background-color: #fff;
+
+  &--featured {
+    background-color: $paper-surface;
+    border-left: 4px solid $paper-accent;
+  }
+}
+
+.research-card__title {
+  margin: 0 0 0.25em !important;
+  padding: 0 !important;
+  border: none !important;
+  font-size: 1.15em;
+  line-height: 1.35;
+
+  a {
+    color: $darker-gray;
+    text-decoration: none;
+
+    &:hover {
+      color: $paper-accent;
+      text-decoration: underline;
+    }
+  }
+}
+
+.research-card__meta {
+  margin: 0 0 0.65em !important;
+  font-size: 0.86em;
+  color: $gray;
+}
+
+.research-card__summary {
+  margin: 0 0 0.85em !important;
+  font-size: 0.94em;
+  line-height: 1.58;
+}
+
+.research-card__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  font-size: 0.85em;
+}

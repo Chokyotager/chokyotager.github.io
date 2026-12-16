@@ -12,7 +12,7 @@ title                    : "Hilbert Lam"
 title_separator          : "-"
 name                     : &name "Hilbert Lam"
 description              : &description "Biology student"
-url                      : https://chokyotager.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+url                      : https://hilbertlam.com # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "chokyotager/chokyotager.github.io"
 
@@ -128,14 +128,19 @@ og_image                 :  # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  type                   : Person
+  name                   : "Hilbert Lam"
+  links:
+    - "https://scholar.google.com/citations?user=lV1N_sQAAAAJ&hl=en"
+    - "https://orcid.org/0000-0001-6129-2703"
+    - "https://github.com/chokyotager"
+    - "https://www.researchgate.net/profile/Hilbert-Lam"
+    - "https://www.linkedin.com/in/hilbert-lam-56b4a01ab"
 
 
 # Analytics
 analytics:
-  provider               :  "google-universal" # false (default), "google", "google-universal", "google-analytics-4", "custom"
+  provider               : false # false (default), "google", "google-universal", "google-analytics-4", "custom"
   google:
     tracking_id          :
 

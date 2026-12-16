@@ -1,0 +1,55 @@
+---
+layout: default
+---
+
+{% include base_path %}
+
+<main id="main" class="paper-wrapper" role="main">
+  <nav class="paper-back" aria-label="Breadcrumb">
+    <a href="{{ base_path }}/research/">&larr; Research</a>
+  </nav>
+
+  <article itemscope itemtype="https://schema.org/ScholarlyArticle">
+    {% if page.citation_title %}
+      <meta itemprop="headline" content="{{ page.citation_title | escape }}">
+    {% elsif page.title %}
+      <meta itemprop="headline" content="{{ page.title | escape }}">
+    {% endif %}
+    {% if page.description %}
+      <meta itemprop="description" content="{{ page.description | escape }}">
+    {% endif %}
+    {% if page.citation_publication_date %}
+      <meta itemprop="datePublished" content="{{ page.citation_publication_date | escape }}">
+    {% endif %}
+
+    <header class="paper-header">
+      {% if page.title %}
+        <h1 class="paper-header__title">{{ page.title }}</h1>
+      {% endif %}
+      {% if page.subtitle %}
+        <p class="paper-header__subtitle">{{ page.subtitle }}</p>
+      {% endif %}
+      {% if page.authors_display %}
+        <p class="paper-header__authors" itemprop="author">{{ page.authors_display }}</p>
+      {% endif %}
+      {% if page.venue_display %}
+        <p class="paper-header__meta">{{ page.venue_display }}</p>
+      {% endif %}
+
+      {% if page.paper_links %}
+        <div class="paper-links">
+          {% for item in page.paper_links %}
+            <a class="paper-btn{% if item.primary %} paper-btn--primary{% endif %}" href="{{ item.url }}"{% if item.external %} target="_blank" rel="noopener"{% endif %}>
+              {% if item.icon %}<i class="{{ item.icon }}" aria-hidden="true"></i>{% endif %}
+              <span>{{ item.label }}</span>
+            </a>
+          {% endfor %}
+        </div>
+      {% endif %}
+    </header>
+
+    <section class="paper-content" itemprop="articleBody">
+      {{ content }}
+    </section>
+  </article>
+</main>
