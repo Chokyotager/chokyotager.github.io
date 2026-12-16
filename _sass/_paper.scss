@@ -395,3 +395,16 @@ $paper-border: #dbe3ec;
     }
   }
 }
+
+/* Match sidebar icons to paper accent blue */
+.author__urls.social-icons {
+  i,
+  .fa,
+  .fas,
+  .fab,
+  .far,
+  .fa-solid,
+  .ai {
+    color: $paper-accent;
+  }
+}

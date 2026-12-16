@@ -200,6 +200,16 @@ html[data-theme="dark"] {
           color: $dm-heading;
         }
       }
+
+      i,
+      .fa,
+      .fas,
+      .fab,
+      .far,
+      .fa-solid,
+      .ai {
+        color: $dm-link;
+      }
     }
 
     .btn--inverse {
