@@ -15,6 +15,8 @@ redirect_from:
 
 Hello! I'm Hilbert Lam (林潤然). I am a biology student. My main overarching interests are in computer-aided drug design (CADD) and applying AI to biology. I work rather extensively in this field and am familiar with the virtual screening and drug discovery pipelines.
 
-I am Chinese Singaporean, born and raised in Singapore. As of now, I am a PhD student at the University of Cambridge under the supervision of Professor Michele Vendruscolo. Previously, I received a diploma (associate degree equivalent) in Biomedical Science from Singapore Polytechnic and a Bachelor of Science (Honours) degree from Nanyang Technological University.
+I also independently research on AI architectures and algorithms.
+
+I am Chinese Singaporean, born and raised in Singapore. As of now, I am a PhD student at the University of Cambridge under the supervision of Professor Michele Vendruscolo. Previously, I received a Bachelor of Science (Honours) degree from Nanyang Technological University and a diploma (associate degree equivalent) in Biomedical Science from Singapore Polytechnic.
 
 Feel free to drop me an email if you would like to have a chat!
